@@ -1,0 +1,6 @@
+{
+  "name": "CreatorGrowth AI",
+  "description": "AI-powered YouTube and Instagram social media growth manager with live speech-to-speech translation, analytics insights, smart topic analysis, SEO studio, content calendar, and offline daily reminders.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
